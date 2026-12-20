@@ -1,3 +1,5 @@
+
+
 # Internship Tracker
 
 A full-stack **MERN** (MongoDB, Express.js, React.js, Node.js) web application that helps students track internship and job applications, deadlines, job description documents, interview stages, and personal notes in one clean, editable table.
@@ -130,10 +132,16 @@ Open `http://localhost:5173` in your browser.
 
 ## Screenshots / Demonstration
 
-> *Add screenshots or a short screen-recording/demo link here before submitting.*
+
 >
 > - Main Tracker Table & Add Job Form
+> - <img width="1736" height="870" alt="Screenshot 2026-12-20 145233" src="https://github.com/user-attachments/assets/f9f70b1c-1612-4f2c-aed7-fd4292a527c4" />
+
 > - Row Edit Mode & Custom Status
+> - <img width="1816" height="891" alt="Screenshot 2026-12-20 145222" src="https://github.com/user-attachments/assets/0ed328ea-c7ec-4199-9312-febb374845f1" />
+
+> 
+> - 
 > - Uploaded PDF/DOCX Viewing
 
 ---
